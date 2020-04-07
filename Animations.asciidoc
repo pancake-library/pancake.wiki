@@ -8,7 +8,7 @@ You create animation by typing:
 
 `pancake.addAnimation(object_name, animation_name, folder, speed)`
 
-Where `object_name` is the name of the object this animation will be able to be applied to `animation_name` is the name of action this animation represents (for example running, idle etc.), `folder` is the path where the animation is and `speed` is the speed of the animation, so how long a frame should last (expressed in milliseconds; the base value being 150).
+Where `object_name` is the name of the object this animation will be able to be applied to `animation_name` is the name of action this animation represents (for example running, idle, etc.), `folder` is the path where the animation is and `speed` is the speed of the animation, so how long a frame should last (expressed in milliseconds; the base value being 150).
 
 **NOTE:**
 
