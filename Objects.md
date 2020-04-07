@@ -3,7 +3,7 @@
 Pancake object is part of data that you give to pancake so it can simulate things about this object. For example, you can create an object named player and give it animation/static image, apply physics to it, define if it should collide, etc.
 
 # Object's attributes
-## Here are the values that **every pancake object should have:**
+### Here are the values that **every pancake object should have:**
 * x <- horizontal coordinate of the object. Combined with "y", it defines the position of the object. This defines where the left edge of an object should be.
 
 * y <- vertical coordinate of the object. Combined with "x", it defines the position of the object. This defines where the top edge of an object should be.
@@ -12,7 +12,7 @@ Pancake object is part of data that you give to pancake so it can simulate thing
 
 * height <- the height of the object. It's used for collision and such.
 
-## Here are some parameters that are **optional:**
+### Here are some parameters that are **optional:**
 
 * colliding <- Tells if the object should collide with other objects with colliding set to true. If it's not set to anything, it will act as if it's false.
 
@@ -20,13 +20,19 @@ Pancake object is part of data that you give to pancake so it can simulate thing
 
 * image <- This defines what image should be displayed for this object. *Remember, it is a string* containing the name you've given the image while adding it using pancake.addImage. If the object has no image set, it will be invisible, but will still collide and act as it was there!
 
-## Other (less important):
+* layer <- Defines what layer the object should be in. For more on how layers work, visit https://github.com/pancake-library/pancake/wiki/layers
 
-*animation <- this contains the animation table of the object. You generally don't use it anywhere because you can use pancake.changeAnimation(object, animation_name) and that's easier. This table contains frames, speed, the current time of frame and its name in it. More on that topic here: https://github.com/pancake-library/pancake/wiki/animations
+### Other (less important):
 
-* forces <- This contains all forces that are being applied on the object
+* animation <- this contains the animation table of the object. You generally don't use it anywhere because you can use pancake.changeAnimation(object, animation_name) and that's easier. This table contains frames, speed, the current time of frame and its name in it. More on that topic here: https://github.com/pancake-library/pancake/wiki/animations
 
-# How to add object?
+* forces <- This contains all forces that are being applied on the object *(if physics were applied to it)* such as gravity. For how forces work visit: https://github.com/pancake-library/pancake/wiki/forces
+
+### Physic attributes
+
+It's advised to use pancake.getStat(object, attribute_nam) to get a parameter that is related to physics such as friction, velocity, acceleration, mass or direction! For more information visit: https://github.com/pancake-library/pancake/wiki/pancake.getStat
+
+# How to add an object?
 
 For this, see https://github.com/pancake-library/pancake/wiki/pancake.addObject
 
