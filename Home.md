@@ -7,6 +7,8 @@ And the name? Well, creating games with it is as easy as making a pancake, but a
 
 Here you'll find links to:
 
+Getting started - https://github.com/pancake-library/pancake/wiki/Getting-Started
+
 Tutorials - (tutorials)
 
 Documentation - (docs)
