@@ -24,7 +24,7 @@ Where `object` is the object you want the animation to be applied to and `animat
 
 **NOTE:**
 
-You can only apply animations to objects with the same name as the object_name parameter was used when creating the animation. For example:
+You can only apply animations to objects with the same name as the `object_name` parameter was used when creating the animation. For example:
 
 `player_object = pancake.addObject({x = 0, y = 0, width = 1, height = 1, name = "NAME"`
 
