@@ -8,7 +8,7 @@
 
 * [Settings](https://github.com/pancake-library/pancake-wiki/wiki/Settings)
 
-* [Attributes](https://github.com/pancake-library/pancake-wiki/wiki/attributes)
+* [Attributes](https://github.com/pancake-library/pancake-wiki/wiki/Pancake-Attributes)
 
 * [Objects](https://github.com/pancake-library/pancake-wiki/wiki/Objects)
 
