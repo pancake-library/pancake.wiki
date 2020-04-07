@@ -8,4 +8,4 @@ And the name? Well, creating games with it is as easy as making a pancake, but r
 [How to get started?](https://github.com/pancake-library/pancake/wiki/Getting-Started)
 
 ### **Have fun baking!**
-![](https://i.imgur.com/tHYz95W.png) ~Pancake icon by Unsua Design (https://www.instagram.com/unsuadesign/)
+![](https://i.imgur.com/tHYz95W.png) ~Pancake icon by [Unsua Design](https://www.instagram.com/unsuadesign/)
