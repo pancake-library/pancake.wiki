@@ -1,13 +1,17 @@
-Main articles:
+**Main articles:**
 
 * [Home](https://github.com/pancake-library/pancake-wiki/wiki)
 
 * [Getting Started](https://github.com/pancake-library/pancake/wiki/Getting-Started)
 
-Topics:
+**Topics:**
 
 * [Objects](https://github.com/pancake-library/pancake-wiki/wiki/Objects)
 
 * [Layers](https://github.com/pancake-library/pancake-wiki/wiki/Layers)
 
 * [Animations](https://github.com/pancake-library/pancake-wiki/wiki/Animations)
+
+**Functions:**
+
+* [pancake.getStat()](https://github.com/pancake-library/pancake-wiki/wiki/pancake.getStat())
