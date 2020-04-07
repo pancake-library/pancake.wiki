@@ -17,6 +17,10 @@ Collections contain all pancake made things such as:
 * `images`
 * `sounds`
 
+**NOTE:**
+
+Timers and objects items of collection has it's unique ID parameter.
+
 ## Settings
 
 Settings are what define how pancake behaves. You can read more about them [here](https://github.com/pancake-library/pancake-wiki/wiki/Settings).
@@ -32,3 +36,7 @@ will force the camera to follow the position of `player` object.
 * `lastdt` <- Value if last time between updates.
 
 * `target` <- Indicates object that should be inspected when `debugMode` is `true`.
+
+## Use
+
+You can of course get and change every single attribute of pancake just they way you want to!
