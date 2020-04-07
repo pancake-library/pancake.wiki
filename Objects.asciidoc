@@ -29,7 +29,7 @@ Pancake object is part of data that you give to pancake so it can simulate thing
 
 ### Physic attributes
 
-It's advised to use https://github.com/pancake-library/pancake/wiki/pancake.getStat()[pancake.getStat()] to get a parameter that is related to physics such as friction, velocity, acceleration, mass or direction!library/pancake/wiki/pancake.getStat
+It's advised to use https://github.com/pancake-library/pancake/wiki/pancake.getStat()[pancake.getStat()] to get a parameter that is related to physics such as friction, velocity, acceleration, mass or direction! 
 
 # How to add an object?
 
