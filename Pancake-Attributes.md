@@ -27,7 +27,7 @@ Settings are what define how pancake behaves. You can read more about them [here
 
 `pancake.cameraFollow = player`
 
-will force the camera to follow the position of of `player` object.
+will force the camera to follow the position of `player` object.
 
 * `lastdt` <- Value if last time between updates.
 
