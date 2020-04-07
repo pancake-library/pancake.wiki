@@ -22,3 +22,10 @@ The window parameter is a table containing information on how to display things.
 
 ## Physics settings
 
+Physics parameters determine how physic in your game will work.
+
+* `meter` (10) <- Defines how many pancake pixels is equal to a meter.
+
+* 'gravityX` (0) <- Defines gravity's vector `x` parameter. It's probably going to be 0 most of the time, but hey, you can change it.
+
+* `gravityY` (10×pancake.meter) <- Defines gravity's `y` parameter. 
