@@ -6,7 +6,7 @@ A simple function that returns the given attribute of the given object.
 
 ## Inputs:
 
-* `object ` <- Which object's attribute should be used.
+* `object` <- Which object's attribute should be used.
 * `attribute` <- What attribute should be returned.
 
 ## Outputs:
