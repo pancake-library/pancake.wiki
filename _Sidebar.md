@@ -14,6 +14,6 @@
 
 **Functions:**
 
-[pancake.addObject()](https://github.com/pancake-library/pancake-wiki/wiki/pancake.addObject())
+* [pancake.addObject()](https://github.com/pancake-library/pancake-wiki/wiki/pancake.addObject())
 
 * [pancake.getStat()](https://github.com/pancake-library/pancake-wiki/wiki/pancake.getStat())
