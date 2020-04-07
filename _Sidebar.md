@@ -4,6 +4,8 @@
 
 * [Getting Started](https://github.com/pancake-library/pancake/wiki/Getting-Started)
 
+* [Settings](https://github.com/pancake-library/pancake-wiki/wiki/Settings)
+
 **Topics:**
 
 * [Objects](https://github.com/pancake-library/pancake-wiki/wiki/Objects)
