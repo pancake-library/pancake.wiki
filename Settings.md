@@ -6,8 +6,11 @@ They are a set of parameters that define how pancake should behave. This article
 
 The window parameter is a table containing information on how to display things. These informations are as follows
 
-* `x` <- Defines horizontal coordinate of the window.
+* `x` (0) <- Defines horizontal coordinate of the window.
 
-* `y` <- Defines vertical coordinate of the window.
+* `y` (0) <- Defines vertical coordinate of the window.
 
-* `width` <- Defines how 
+* `width` (64) <- Defines how many wide the pancake display should be. It's measured in pixels.
+
+* `height` (width) <- Defines how high the pancake display should be. It's also measured in pixels 
+
