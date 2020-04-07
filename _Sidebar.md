@@ -8,6 +8,8 @@
 
 * [Settings](https://github.com/pancake-library/pancake-wiki/wiki/Settings)
 
+* [Attributes](https://github.com/pancake-library/pancake-wiki/wiki/attributes)
+
 * [Objects](https://github.com/pancake-library/pancake-wiki/wiki/Objects)
 
 * [Layers](https://github.com/pancake-library/pancake-wiki/wiki/Layers)
