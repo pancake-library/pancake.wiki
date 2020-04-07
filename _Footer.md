@@ -1,1 +1,1 @@
-Post by MightyPancake
+Wiki created by MightyPancake
