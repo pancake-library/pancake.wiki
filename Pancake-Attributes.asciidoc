@@ -12,14 +12,18 @@ Most attributes fall to categories which are listed below.
 
 Collections contain all pancake made things such as:
 * `buttons`
+
 * `objects`
+
 * `timers`
+
 * `images`
+
 * `sounds`
 
 **NOTE:**
 
-Timers and objects items of collection has it's unique ID parameter.
+Timers and objects items of a collection have their unique ID parameters.
 
 ## Settings
 
@@ -39,4 +43,4 @@ will force the camera to follow the position of `player` object.
 
 ## Use
 
-You can of course get and change every single attribute of pancake just they way you want to!
+You can, of course, get and change every single attribute of pancake just the way you want to!
