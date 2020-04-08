@@ -27,7 +27,7 @@ Timers and objects items of a collection have their unique ID parameters.
 
 ## Settings
 
-Settings are what define how pancake behaves. You can read more about them [here](https://github.com/pancake-library/pancake-wiki/wiki/Settings).
+Settings are what define how pancake behaves. You can read more about them https://github.com/pancake-library/pancake-wiki/wiki/Settings[here].
 
 ## Other
 
