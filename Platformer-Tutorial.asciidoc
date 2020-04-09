@@ -139,7 +139,7 @@ With all of the above set up, we just need to make sure our `player` object can 
 
 `pancake.addImage("right_clicked", "images")`
 
-`right = pancake.addButton({name = "right", x = love.graphics.getWidth() - 16*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "d", scale = pancake.window.pixelSize})`
+`right = pancake.addButton({name = "right", x = 18*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "d", scale = pancake.window.pixelSize})`
 
 This code adds images that should appear when a button named `right` is clicked and when it's not.  Now, let's do the same for other buttons like this:
 
@@ -153,7 +153,7 @@ This code adds images that should appear when a button named `right` is clicked 
 
 `pancake.addImage("jump_clicked", "images")`
 
-`jump = pancake.addButton({name = "jump", x = love.graphics.getWidth()/2 - 7*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "w", scale = pancake.window.pixelSize})`
+`jump = pancake.addButton({name = "jump", x = love.graphics.getWidth() - 16*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "w", scale = pancake.window.pixelSize})`
 
 Now, run the game and see what changes. You should see two buttons that can be clicked or just get pressed by hitting `a`, `w` or `d` key on your keyboard!
 
