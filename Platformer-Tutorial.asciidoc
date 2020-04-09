@@ -6,7 +6,7 @@ The goal of this tutorial is to create a simple platformer game, where the playe
 
 Make sure you're familiar with https://github.com/pancake-library/pancake-wiki/wiki/Getting-Started[Getting Started]  article, so you know the basics.
 
-Also, keep in mind this tutorial is just kept as simple as possible, so it misses various information on different topics. However, whenever something is mentioned here you can always (and it's very advised to) click the link discussing the topic/function. With that being said, let's jump right into action!
+Also, keep in mind this tutorial is just kept as simple as possible, so it misses various information on different topics. However, whenever something is mentioned here you can always (and it's very advised to) click the link discussing the topic/function. Also, if you get lost, you can always visit the https://github.com/pancake-library/platformer-template[platformer template] to see the goal and notice any mistakes of yours! With that being said, let's jump right into action!
 
 ## Quick set up
 
@@ -28,7 +28,7 @@ This is the line that https://github.com/pancake-library/pancake-wiki/wiki/panca
 
 To create our player object simply use https://github.com/pancake-library/pancake-wiki/wiki/pancake.addObject()[pancake.addObject()] like this under the `pancake.init({window = {pixelSize = love.graphics.getHeight()/64}})` line of code:
 
-`player = pancake.addObject({x = 0, y = 20, width = 6, height = 11, name = "dexter", colliding = true, offsetX = -5, offsetY = -2})`
+`player = pancake.addObject({x = 25, y = 30, width = 6, height = 11, name = "dexter", colliding = true, offsetX = -5, offsetY = -2})`
 
 This will create a variable named player and assign an object to it that has different https://github.com/pancake-library/pancake-wiki/wiki/Objects#objects-attributes[attributes]. Now, we want to run our game to see the results of our work.
 
@@ -41,3 +41,28 @@ When you do this you should see that the pancake animation plays and nothing els
 ## Invisible, yet alive
 
 How do you make an object visible? Well, you give it an image or an animation. In this case, we will create an animation, so he doesn't look like he's dead. To make that, we need some images (frames), so that we can define our animation!
+Go https://github.com/pancake-library/platformer-template/tree/master/images[here] and download assets that are going to be used in this tutorial! After downloading them, copy the `images` folder and swap it with your `images` folder in your game folder!
+
+Now, let's get back to coding. Under the line, you've previously written add these two:
+
+`pancake.addAnimation("dexter", "idle", "images/animations", 100)`
+
+`pancake.addAnimation("dexter", "run", "images/animations", 50)`
+
+This adds two animations that can be used by any object named `dexter`. You can read more on animations https://github.com/pancake-library/pancake-wiki/wiki/Animations[here].
+
+While we're adding things, let's add images for the ground for boxes that the player will be able to interact with!
+
+`pancake.addImage("ground","images")`
+
+`pancake.addImage("grass","images")`
+
+`pancake.addImage("box","images")`
+
+This adds images that are going to be used. More on how it works https://github.com/pancake-library/pancake-wiki/wiki/pancake.addImage()[here].
+
+Now, we need to apply the animation we made to the player object and it can be done with this line of code:
+
+`pancake.changeAnimation(player, "idle")`
+
+Now, let's check how the game looks! Once again drag the game folder to your LÖVE engine.
