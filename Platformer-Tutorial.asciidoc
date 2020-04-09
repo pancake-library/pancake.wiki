@@ -281,6 +281,6 @@ Now you've mastered the basics of making a platformer in pancake! There are many
 
 You can add platforms, change jump height, movement speed and even https://github.com/pancake-library/pancake-wiki/wiki/Pancake-Attributes#other[attach the camera to the player]!
 
-If by any chance you've lost, here's the https://github.com/pancake-library/platformer-template[template]that you should end up with! Have fun baking!
+If by any chance you've lost, here's the https://github.com/pancake-library/platformer-template[template] that you should end up with! Have fun baking!
 
 -MightyPancake
