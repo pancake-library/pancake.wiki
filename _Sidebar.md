@@ -4,6 +4,10 @@
 
 * [Getting Started](https://github.com/pancake-library/pancake/wiki/Getting-Started)
 
+**Tutorials:**
+
+[1. Platformer Tutorial](https://github.com/pancake-library/pancake-wiki/wiki/Platformer-Tutorial)
+
 **Topics:**
 
 * [Settings](https://github.com/pancake-library/pancake-wiki/wiki/Settings)
