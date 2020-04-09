@@ -139,7 +139,7 @@ With all of the above set up, we just need to make sure our `player` object can 
 
 `pancake.addImage("right_clicked", "images")`
 
-`pancake.addButton({name = "right", x = love.graphics.getWidth() - 16*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "d", scale = pancake.window.pixelSize})`
+`right = pancake.addButton({name = "right", x = love.graphics.getWidth() - 16*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "d", scale = pancake.window.pixelSize})`
 
 This code adds images that should appear when a button named `right` is clicked and when it's not.  Now, let's do the same for other buttons like this:
 
@@ -147,12 +147,140 @@ This code adds images that should appear when a button named `right` is clicked 
 
 `pancake.addImage("left_clicked", "images")`
 
-`pancake.addButton({name = "left", x = 2*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "a", scale = pancake.window.pixelSize})`
+`left = pancake.addButton({name = "left", x = 2*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "a", scale = pancake.window.pixelSize})`
 
 `pancake.addImage("jump", "images")`
 
 `pancake.addImage("jump_clicked", "images")`
 
-`pancake.addButton({name = "jump", x = love.graphics.getWidth()/2 - 7*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "w", scale = pancake.window.pixelSize})`
+`jump = pancake.addButton({name = "jump", x = love.graphics.getWidth()/2 - 7*pancake.window.pixelSize, y = love.graphics.getHeight() - 16*pancake.window.pixelSize, width = 14, height = 14, key = "w", scale = pancake.window.pixelSize})`
 
 Now, run the game and see what changes. You should see two buttons that can be clicked or just get pressed by hitting `a`, `w` or `d` key on your keyboard!
+
+## Making buttons useful
+
+Although the buttons can be freely pressed they still do nothing. Let's change that!
+
+Navigate to the line that contains this piece of code:
+
+`function love.update(dt)`
+
+`pancake.update(dt) --Passing time between frames to pancake!`
+
+`end`
+
+This is where all time-based things happen in pancake and LÖVE engine in general! the `dt` is a number that tells how many seconds have passed since the last update. For more info head to https://github.com/pancake-library/pancake/wiki/Getting-Started[Getting Started] or https://love2d.org/wiki/love.update[LÖVE's documentation on love.update()].
+
+Under this line
+
+`pancake.update(dt) --Passing time between frames to pancake!`
+
+add the following one:
+
+`if pancake.isButtonClicked(right) and pancake.facing(player).down then`
+
+`pancake.applyForce(player, {x = 200, y = 0, relativeToMass = true})`
+
+`pancake.changeAnimation(player, "run")`
+
+`player.flippedX = false`
+
+`end`
+
+Now, let's discuss what each line does. First one:
+
+`if pancake.isButtonClicked(right) and pancake.facing(player).down then`
+
+opens an `if` that checks if the right button is clicked and if the player object is facing anything down (so that player won't be able to run while mid-air).
+
+The second line:
+
+`pancake.applyForce(player, {x = 200, y = 0, relativeToMass = true})`
+
+makes sure that if conditions above are met, pancake should apply a force to `player` object that is only vertical and relative to the object's mass. This will move the `player` object.
+
+The third one:
+
+`pancake.changeAnimation(player, "run")`
+
+changes the animation of `player` object to "run". Pretty simple.
+
+The next one:
+
+`player.flippedX = false`
+
+makes sure that our object isn't flipped on X-axis. In other words, makes sure that our image is "_facing_" right.
+
+Now that you know what every line does let's mimic the code above to create the ability to move left!
+
+`if pancake.isButtonClicked(left) and pancake.facing(player).down then`
+
+`pancake.applyForce(player, {x = -200, y = 0, relativeToMass = true})`
+
+`pancake.changeAnimation(player, "run")`
+
+`player.flippedX = true`
+
+`end`
+
+Finally, we want to make sure that when the player isn't moving the animation changes back! Let's add this piece of code below:
+
+`if not pancake.isButtonClicked(right) and not pancake.isButtonClicked(left) then`
+
+`if pancake.facing(player).down then`
+
+`if player.velocityX == 0 then`
+
+`pancake.changeAnimation(player, "idle")`
+
+`else`
+
+`player.image = "dexter_idle1"`
+
+`player.animation = nil`
+
+`end`
+
+`else`
+
+`player.image = "dexter_run3"`
+
+`player.animation = nil`
+
+`end`
+
+`end`
+
+This code makes sure that the `player` object won't look weird. If none of the movement keys are held and the player isn't moving, he'll go back to his `idle` animation. If he is moving though, he will be standing still (which looks like he is stopping). Finally, if he is just not touching anything that is below him, the player will be having it's frame number 3 from `run` animation (which looks like he's jumping).
+
+Run the game and observe what happens when you press the movement buttons!
+
+## Let's bounce
+
+The last thing we have to add is jumping, so let's do that! Add this code:
+
+`if pancake.isButtonClicked(jump) and pancake.facing(player).down then`
+
+`pancake.applyForce(player, {x = 0, y = -70, relativeToMass = true}, 1)`
+
+`player.image = "dexter_run3"`
+
+`player.animation = nil`
+
+`end`
+
+This will make it so that when `jump` button is pressed a horizontal force of 70 (and also relative to mass) will be applied to `player` object.
+
+*NOTE:*
+
+This time we used 1 as the last parameter for `pancake.applyForce()` function. That is because by default all forces applied to an object are multiplied by the time this force is being applied, which by default is `dt`. This worked fine when we want to move because the same amount of time the button is pressed the object moves. However, this time the jump should always be the same height! That's why instead of leaving the last parameter blank, we set it to 1.
+
+# What now?
+
+Now you've mastered the basics of making a platformer in pancake! There are many, many things you can learn to improve your game, so please, take a look into the documentation https://github.com/pancake-library/pancake-wiki/wiki[here].
+
+You can add platforms, change jump height, movement speed and even https://github.com/pancake-library/pancake-wiki/wiki/Pancake-Attributes#other[attach the camera to the player]!
+
+If by any chance you've lost, here's the https://github.com/pancake-library/platformer-template[template]that you should end up with! Have fun baking!
+
+-MightyPancake
