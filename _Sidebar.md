@@ -6,7 +6,7 @@
 
 **Tutorials:**
 
-[1. Platformer Tutorial](https://github.com/pancake-library/pancake-wiki/wiki/Platformer-Tutorial)
+* [1. Platformer Tutorial](https://github.com/pancake-library/pancake-wiki/wiki/Platformer-Tutorial)
 
 **Topics:**
 
